@@ -1,0 +1,4 @@
+1. simulation figure (a).
+2. up conversion process, 975nm, removing virtual line.
+3. Yellow color in PL spectrum.
+4. 
